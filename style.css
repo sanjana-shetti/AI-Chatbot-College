@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    background:linear-gradient(135deg,#8e2de2,#ff4ecd,#6c63ff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:96%;
+    height:96vh;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(20px);
+    border-radius:25px;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
+}
+
+.header{
+    height:75px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+    font-weight:bold;
+    color:white;
+    background:linear-gradient(90deg,#7b2ff7,#f107a3);
+    flex-shrink:0;
+}
+
+.chat-box{
+    flex:1;
+    overflow-y:auto;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.chat-box::-webkit-scrollbar{
+    width:8px;
+}
+
+.chat-box::-webkit-scrollbar-thumb{
+    background:#ffffff80;
+    border-radius:20px;
+}
+
+.user{
+    align-self:flex-end;
+    background:linear-gradient(90deg,#5d5fef,#7b2ff7);
+    color:white;
+    padding:14px 18px;
+    border-radius:18px 18px 4px 18px;
+    max-width:70%;
+    font-size:17px;
+    word-wrap:break-word;
+}
+
+.bot{
+    align-self:flex-start;
+    background:white;
+    color:#333;
+    padding:14px 18px;
+    border-radius:18px 18px 18px 4px;
+    max-width:70%;
+    font-size:17px;
+    word-wrap:break-word;
+    line-height:1.5;
+}
+
+.input-area{
+    display:flex;
+    gap:15px;
+    padding:18px;
+    background:rgba(255,255,255,.08);
+    border-top:1px solid rgba(255,255,255,.15);
+    flex-shrink:0;
+}
+
+.input-area input{
+    flex:1;
+    height:55px;
+    border:none;
+    outline:none;
+    border-radius:30px;
+    padding:0 22px;
+    font-size:18px;
+}
+
+.input-area button{
+    width:130px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(90deg,#7b2ff7,#9b2cf5);
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.input-area button:hover{
+    transform:scale(1.05);
+}
+
+.typing{
+    display:flex;
+    gap:6px;
+    padding:10px;
+}
+
+.typing span{
+    width:10px;
+    height:10px;
+    background:#7b2ff7;
+    border-radius:50%;
+    animation:typing 1s infinite;
+}
+
+.typing span:nth-child(2){
+    animation-delay:.2s;
+}
+
+.typing span:nth-child(3){
+    animation-delay:.4s;
+}
+
+@keyframes typing{
+
+    0%,100%{
+        transform:translateY(0);
+        opacity:.5;
+    }
+
+    50%{
+        transform:translateY(-6px);
+        opacity:1;
+    }
+
+}
